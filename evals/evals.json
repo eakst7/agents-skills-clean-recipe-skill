@@ -1,0 +1,54 @@
+{
+  "skill_name": "clean-recipe",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you turn this into something I can actually cook from and print? https://www.allrecipes.com/recipe/23600/worlds-best-lasagna/ I'm tired of scrolling past all the stories and reviews.",
+      "expected_output": "A clean, print-ready HTML card: title, source, yield and times; all ingredients and steps; clutter removed; table-backed gram equivalents; preparation tasks for prepped ingredients at the top.",
+      "files": [],
+      "assertions": [
+        "Delivers a printable deliverable file (HTML, Markdown, or PDF)",
+        "Header carries the title, source URL, yield, and prep/cook/total times",
+        "All 21 key ingredients are retained",
+        "9 to 10 numbered steps retained",
+        "Story, reviews, photo credits, and nutrition are stripped",
+        "Volume measures get table-backed gram equivalents",
+        "HTML uses a two-column US Letter print layout",
+        "Preparation tasks for prepped ingredients appear at the top"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Printable version of this recipe please: https://www.kingarthurbaking.com/recipes/classic-chocolate-chip-cookies-recipe — keep the measurements as published but add gram weights where there's a reliable conversion.",
+      "expected_output": "A clean, print-ready HTML card with all ingredients and steps; published weights preserved without duplication; table-backed volumes gain grams; no Preparation section because the ingredients need no prep.",
+      "files": [],
+      "assertions": [
+        "Delivers a printable deliverable file (HTML, Markdown, or PDF)",
+        "Header carries the title, source URL, yield, and times",
+        "All 12 key ingredients are retained",
+        "All 9 key steps are retained",
+        "Published gram weights are kept without duplication",
+        "Table-backed small volumes (salt, vanilla, baking soda) gain gram equivalents",
+        "Almond extract, which has no table entry, stays in volumes",
+        "Editorial tips and review counts are stripped",
+        "No empty Preparation section is shown"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Can you make this into a clean printable recipe card? https://www.bbcgoodfood.com/recipes/hoisin-duck-stir-fry",
+      "expected_output": "A clean, one-page card with the recipe's ingredients and steps, clutter stripped, and a Preparation section at the top collecting the slicing, shredding, peeling and quartering the ingredient list assumes.",
+      "files": [],
+      "assertions": [
+        "Delivers a printable deliverable file (HTML, Markdown, or PDF)",
+        "Header carries the title, source URL, yield, and prep/cook times",
+        "All 13 key ingredients are retained",
+        "Both published method steps are retained (splitting long paragraphs is allowed)",
+        "Story, ratings, subscribe prompts, tips and nutrition are stripped",
+        "Preparation section appears above the ingredients with at least five tasks",
+        "Preparation tasks are not repeated inside the method",
+        "HTML uses a two-column US Letter print layout"
+      ]
+    }
+  ]
+}
